@@ -25,7 +25,7 @@ My research lies at the intersection of human-centered computing, artificial int
 
 ### Game-Based Cognitive Training and Team Performance
 
-**University of Memphis | Virginia Tech**
+**Collaborating Institutions:** University of Memphis and Virginia Tech
 
 This collaborative research investigates the use of interactive gaming environments to study human cognition, communication, coordination, and team performance.
 
