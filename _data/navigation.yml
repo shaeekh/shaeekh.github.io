@@ -1,19 +1,17 @@
-# main links links
+# Main navigation links
+
 main:
   - title: "Home"
     url: /
-    
+
+  - title: "Research"
+    url: /research/
+
   - title: "Publications"
     url: /publications/
 
-  - title: "Feature & Awards"
-    url: /education-awards/    
-    
-  #- title: "Projects"
-   # url: /projects/
-    
-  #- title: "Blog Posts"
-    #url: /blog-posts/ 
-    
+  - title: "Honors & Media"
+    url: /education-awards/
+
   - title: "CV"
     url: /cv/
