@@ -85,13 +85,13 @@ social:
 analytics:
   provider               : "google-universal"
   google:
-    tracking_id          : UA-178445156-1
+    tracking_id          : "UA-178445156-1"
 
 # Site Author
 author:
   name             : "Shaeekh Al Jahan"
   avatar           : "600_600.jpg"
-  bio              : "Ph.D. Researcher | Human-Centered AI | Multimodal Learning"
+  bio              : "Ph.D. Researcher in Computer Science"
   location         : "Memphis, Tennessee, USA"
   employer         : "University of Memphis"
   pubmed           :
@@ -99,7 +99,7 @@ author:
   DBLP             :
   email            : "saljahan@memphis.edu"
   researchgate     : "https://www.researchgate.net/profile/Shaeekh-Jahan"
-  uri              : "https://shaeekh.github.io"
+  uri              :
   bitbucket        :
   codepen          :
   dribbble         :
